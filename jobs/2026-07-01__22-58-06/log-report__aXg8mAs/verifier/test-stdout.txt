@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py F..                                             [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Success Criterion 1: Report contains the correct total request count."""
+>       assert actual_report()["total_requests"] == expected_report()["total_requests"]
+E       assert 7 == 6
+
+/tests/test_outputs.py:40: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_unique_ips
+PASSED ../tests/test_outputs.py::test_top_path
+FAILED ../tests/test_outputs.py::test_total_requests - assert 7 == 6
+========================= 1 failed, 2 passed in 0.01s ==========================

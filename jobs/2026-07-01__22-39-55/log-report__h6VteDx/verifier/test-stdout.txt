@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py ...                                             [100%]
+
+============================== 3 passed in 0.01s ===============================
+/tests/test.sh: line 8: --ctrf=/logs/verifier/ctrf.json: No such file or directory
+/tests/test.sh: line 9: -rA: command not found
